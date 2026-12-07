@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796612304|2897251';
+const CACHE_VERSION = '1796621970|2442074';
 /** @type {string} */
 const CACHE_PREFIX = 'Bichos na Pista-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
